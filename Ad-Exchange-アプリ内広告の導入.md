@@ -10,16 +10,16 @@
 
 ## プロジェクトへのSDKの追加
 ## Android
-- `Assets/Plugins/Android`フォルダに`adstirwebview.jar`を追加します。
+`Assets/Plugins/Android`フォルダに`adstirwebview.jar`を追加します。
 
 ### Amazonモバイル広告を利用される場合
-- `Assets/Plugins/Android`フォルダに`androidwebviewmediation-webview-amazon.jar`, `amazon-ads-5.7.1.1.jar`を追加します。
+`Assets/Plugins/Android`フォルダに`androidwebviewmediation-webview-amazon.jar`, `amazon-ads-5.7.1.1.jar`を追加します。
 
 ## iOS
-- `Assets/Plugins/iOS`フォルダに`GoogleMobileAds.framework`, `AdstirAds.framework`, `libAdMobMediationAdapter-AdstirAds.a`を追加します。
+`Assets/Plugins/iOS`フォルダに`GoogleMobileAds.framework`, `AdstirAds.framework`, `libAdMobMediationAdapter-AdstirAds.a`を追加します。
 
 ### Amazonモバイル広告を利用される場合
-- `Assets/Plugins/iOS`フォルダに`AmazonAds.framework`, `libAdstirAdsMediationAdapter-Amazon.a`を追加します。
+`Assets/Plugins/iOS`フォルダに`AmazonAds.framework`, `libAdstirAdsMediationAdapter-Amazon.a`を追加します。
 
 ## 広告の設置
 実装方法の詳細については[こちら](https://developers.google.com/mobile-ads-sdk/docs/games#unity_plugin_api)を参照してください。
