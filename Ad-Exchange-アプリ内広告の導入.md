@@ -1,4 +1,7 @@
 ## 対応OS
+- Android 2.3.3 以降必須
+- iOS 6.0以降必須  (Amazonモバイル広告は、iOS 7.0以降のみ対応)
+
 
 ## GoogleMobileAdsUnityPluginのインポート
 1. [GoogleMobileAdsUnityPlugin](https://github.com/googleads/googleads-mobile-unity/releases)をダウンロードします。
@@ -6,21 +9,23 @@
 3. Import Unity Pakageの画面でGoogleMobileAdsの全てのファイルをインポートします。
 
 ## プロジェクトへのSDKの追加
-### Android
-`Assets/Plugins/Android`フォルダに`adstirwebview.jar`を追加します。
-#### Amazonモバイル広告を利用される場合
-`Assets/Plugins/Android`フォルダに`androidwebviewmediation-webview-amazon.jar`, `amazon-ads-5.7.1.1.jar`を追加します。
+## Android
+- `Assets/Plugins/Android`フォルダに`adstirwebview.jar`を追加します。
 
-### iOS
-GoogleMobileAdsSDKのダウンロード
-https://firebase.google.com/docs/admob/ios/download?hl=ja#downloadios
+### Amazonモバイル広告を利用される場合
+- `Assets/Plugins/Android`フォルダに`androidwebviewmediation-webview-amazon.jar`, `amazon-ads-5.7.1.1.jar`を追加します。
+
+## iOS
+- `Assets/Plugins/iOS`フォルダに`GoogleMobileAds.framework`, `AdstirAds.framework`, `libAdMobMediationAdapter-AdstirAds.a`を追加します。
+
+### Amazonモバイル広告を利用される場合
+- `Assets/Plugins/iOS`フォルダに`AmazonAds.framework`, `libAdstirAdsMediationAdapter-Amazon.a`を追加します。
 
 ## 広告の設置
 実装方法の詳細については[こちら](https://developers.google.com/mobile-ads-sdk/docs/games#unity_plugin_api)を参照してください。
 
 ### 実装例
-以下のスクリプトを`Main Camera`等に
-
+以下のスクリプトを`Main Camera`等に`Inspector->AddComponent->Scripts`から追加してください。
 ```cs
 using UnityEngine;
 using System.Collections;
@@ -64,14 +69,40 @@ public class Banner : MonoBehaviour {
 ```
 
 ### 対応している広告サイズ
-
 - バナー広告
   - 320x50
   - 320x100
   - 300x250
 
-## プロジェクトのビルド
-### Android
+## Xcodeでの設定
 
-### iOS
+## 依存Framework/Libraryの追加
+
+名前|ステータス
+----|----
+CoreBluetooth.framework|Optional
+SafariServices.framework|Optional
+WebKit.framework|Optional
+MediaPlayer.framework|Required
+
+### Amazonモバイル広告を利用される場合
+
+**Amazonモバイル広告は、Bitcodeに対応しておりませんので、ご注意下さい。**
+
+名前|ステータス
+----|----
+CoreLocation.framework|Required
+
+`CoreLocation.framework`を追加しても、エンドユーザー様に無断で位置情報を取得することはございません。
+
+## ビルド設定の変更
+
+1. プロジェクトファイル設定画面を開きます
+1. 動画広告を組み込むビルドターゲットを選択します
+1. `Build Target“タブを選択します
+1. 画面右側の検索窓に`Other Linker Flags`と入力し、検索します
+1. `Other Linker Flags`欄に、`-ObjC`と設定します  
+AdStirのSDKを呼び出すためにはこの設定が必須となり、設定がされていない場合は、案件切れ扱いとなってしまいます
+1. 組み込む対象の全てのビルドターゲットに、同じ設定を行います  
+もしくは、この設定はプロジェクト単位で設定することも可能です
 
