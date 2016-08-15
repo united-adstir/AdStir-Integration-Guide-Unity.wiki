@@ -75,6 +75,7 @@ public class Banner : MonoBehaviour {
   - 300x250
 
 ## Xcodeでの設定
+PlatformをiOSにしてBuildする場合、Xcodeでの設定が追加で必要になります。
 
 ## 依存Framework/Libraryの追加
 
