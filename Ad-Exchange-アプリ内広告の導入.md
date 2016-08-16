@@ -26,7 +26,7 @@
 
 ### 実装例
 1. `Hierarchy`から`Main Camera`等を選択し`Inspector->Add Component->New Script`をクリックします。
-1. `Name`にBannerと入力します。
+1. `Name`に`Banner`と入力します。
 1. `Create and Add`をクリックします。
 1. 追加したスクリプトを以下のスクリプトに変更してください。
 
