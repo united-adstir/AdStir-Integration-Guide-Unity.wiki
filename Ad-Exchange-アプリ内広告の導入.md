@@ -25,7 +25,7 @@
 実装方法の詳細については[こちら](https://developers.google.com/mobile-ads-sdk/docs/games#unity_plugin_api)を参照してください。
 
 ### 実装例
-以下のスクリプトを`Main Camera`等に`Inspector->AddComponent->Scripts`から追加してください。
+`Main Camera`等に`Inspector->Add Component->New Script->Create and Add`からスクリプトを追加して、以下のスクリプトに変更してください。
 ```cs
 using UnityEngine;
 using System.Collections;
