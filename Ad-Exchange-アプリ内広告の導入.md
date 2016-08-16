@@ -25,7 +25,11 @@
 実装方法の詳細については[こちら](https://developers.google.com/mobile-ads-sdk/docs/games#unity_plugin_api)を参照してください。
 
 ### 実装例
-`Main Camera`等に`Inspector->Add Component->New Script->Create and Add`からスクリプトを追加して、以下のスクリプトに変更してください。
+1. `Hierarchy`から`Main Camera`等を選択し`Inspector->Add Component->New Script`をクリックします。
+1. `Name`にBannerと入力します。
+1. `Create and Add`をクリックします。
+1. 追加したスクリプトを以下のスクリプトに変更してください。
+
 ```cs
 using UnityEngine;
 using System.Collections;
@@ -51,9 +55,9 @@ public class Banner : MonoBehaviour {
 	private void RequestBanner()
 	{
 		#if UNITY_ANDROID
-		string adUnitId = "/34264398/united_adstir_sample_android_87407/banner";
+		string adUnitId = "/34264398/united_adstir_sample_android_87407";
 		#elif UNITY_IPHONE
-		string adUnitId = "/34264398/united_adstir_sample_ios_87406/banner";
+		string adUnitId = "/34264398/united_adstir_sample_ios_87406";
 		#else
 		string adUnitId = "unexpected_platform";
 		#endif
@@ -81,10 +85,7 @@ PlatformをiOSにしてBuildする場合、Xcodeでの設定が追加で必要�
 
 名前|ステータス
 ----|----
-CoreBluetooth.framework|Optional
-SafariServices.framework|Optional
 WebKit.framework|Optional
-MediaPlayer.framework|Required
 
 ### Amazonモバイル広告を利用される場合
 
