@@ -91,12 +91,6 @@ WebKit.framework|Optional
 
 **Amazonモバイル広告は、Bitcodeに対応しておりませんので、ご注意下さい。**
 
-名前|ステータス
-----|----
-CoreLocation.framework|Required
-
-`CoreLocation.framework`を追加しても、エンドユーザー様に無断で位置情報を取得することはございません。
-
 ## ビルド設定の変更
 
 1. プロジェクトファイル設定画面を開きます
