@@ -5,7 +5,7 @@
 ## 制限事項
 
 - Unity Cloud Buildでは、Frameworkの追加、ビルド設定の変更ができないため、下記の方法では組み込みが出来ません。  
-独自に[https://docs.unity3d.com/ScriptReference/iOS.Xcode.PBXProject.html](Xcode API)を利用してスクリプトを作成いただくか、近日中に提供予定のUnityパッケージをご利用下さい。
+独自に[Xcode API](https://docs.unity3d.com/ScriptReference/iOS.Xcode.PBXProject.html)を利用してスクリプトを作成いただくか、近日中に提供予定のUnityパッケージをご利用下さい。
 
 ## GoogleMobileAdsUnityPluginのインポート
 1. [GoogleMobileAdsUnityPlugin](https://github.com/googleads/googleads-mobile-unity/releases)をダウンロードします。
