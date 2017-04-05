@@ -40,7 +40,7 @@ InterstitialAd interstitial;
 void requestInterstitial() {
 　　　　#if UNITY_ANDROID
 　　　　　　　　string adUnitId = "INSERT_ANDROID_INTERSTITIAL_AD_UNIT_ID_HERE";
-　　　#elif UNITY_IPHONE
+　　　　#elif UNITY_IPHONE
 　　　　　　　　string adUnitId = "INSERT_IOS_INTERSTITIAL_AD_UNIT_ID_HERE";
 　　　　#else
 　　　　　　　　string adUnitId = "unexpected_platform";
