@@ -38,6 +38,7 @@ using GoogleMobileAds.Api;
 InterstitialAd interstitial;
 
 void requestInterstitial() {
+  // adUnitIdは営業担当者からお知らせいたします。
 　　　　#if UNITY_ANDROID
 　　　　　　　　string adUnitId = "INSERT_ANDROID_INTERSTITIAL_AD_UNIT_ID_HERE";
 　　　　#elif UNITY_IPHONE
@@ -45,6 +46,7 @@ void requestInterstitial() {
 　　　　#else
 　　　　　　　　string adUnitId = "unexpected_platform";
 　　　　#endif
+
 　　　　interstitial = new InterstitialAd(adUnitId);
 　　　　AdRequest request = new AdRequest.Builder().Build();
 　　　　interstitial.OnAdLoaded += HandledOnAdLoaded;
