@@ -29,7 +29,7 @@ PlayServicesResolverを使用して、インポートを行います。
 `Adstir-AndroidManifest-Merge.xml`を`AndroidManifest.xml`にマージしてください。
 
 ## 広告の設置
-実装方法の詳細については[こちら](https://developers.google.com/mobile-ads-sdk/docs/games#unity_plugin_api)を参照してください。
+実装方法の詳細については[こちら](https://developers.google.com/mobile-ads-sdk/docs/games?hl=ja#unity_plugin_api)を参照してください。
 
 ### 実装例
 1. `Hierarchy`から`Main Camera`等を選択し`Inspector->Add Component->New Script`をクリックします。
