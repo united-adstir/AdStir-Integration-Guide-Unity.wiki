@@ -4,7 +4,7 @@ Microsoft HoloLens
 # 対応OS
 Windows10
 
-# 対応UnityのVersion
+# 対応Unity
 Unity5.6
 
 ## プロジェクトへのunitypackageのインポート
