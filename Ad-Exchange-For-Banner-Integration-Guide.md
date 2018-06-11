@@ -27,7 +27,7 @@ We will use the PlayServicesResolver to do the import.
 1. Click Assets -> Google Play Services -> Resolve Client Jars
 
 ## Ad Implementation
-For implementation details click [here](https://developers.google.com/admob/unity/banner)を参照してください。
+For implementation details click [here](https://developers.google.com/admob/unity/banner).
 
 ### Implementation Example
 1. Select Main Camera etc from Hierarchy and click Inspector -> Add Component -> New Script.
@@ -54,8 +54,8 @@ public class Banner : MonoBehaviour {
 	}
 
 	/*
-	 * ここでは、320x50サイズのバナー広告を表示します。
-	 * サイズについての詳細は、営業担当者からお知らせ致します。
+	 * Will display 320x50 ad here
+	 * Details about size will be notified from sales representatives.
 	 */
 	private void RequestBanner()
 	{
