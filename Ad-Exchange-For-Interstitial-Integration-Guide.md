@@ -1,4 +1,4 @@
-## Supported OS
+## Supported OS　version
 - Requires Android 4.1 and above 
 - Requires iOS 6.0 and above
 
