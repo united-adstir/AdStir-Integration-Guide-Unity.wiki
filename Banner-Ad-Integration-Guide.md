@@ -1,7 +1,7 @@
 ## Supported OS version
 
-* Android 2.3.3 or later
-* iOS 6.0 or later
+* Android 2.3.3 or higher
+* iOS 6.0 or higher
 
 ## How to get Unity Plug-In
 
