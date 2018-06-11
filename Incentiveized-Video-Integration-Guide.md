@@ -26,7 +26,7 @@ Import by using PlayServicesResolver
 Included the sample here , the explanation will assuming  that `PlayButton.cs` is use together with button of uGUI. First of all , need to set a Playback Button. 
 
 1. Set up button (`PlayButton`) to start playing the video.
-1. Drag and drop the `PlayButton.cs` placed in Assets on to the button created in the in the 「Hierarchy」 tab.
+1. Drag and drop the `PlayButton.cs` placed in Assets on to the button created in the in the `Hierarchy` tab.
 1. Select the button and click the +button in the `On Click()` column   of `Inspector`.
 1. Select the `○` button from the target of the event added and select the PlayButton from "Scene" tab.
 1. From the `No Function` drop-down menu, select `PlayButton -> Show ()`.
