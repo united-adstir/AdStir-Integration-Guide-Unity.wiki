@@ -28,10 +28,10 @@ Import by using PlayServicesResolver.
 Here, we will explain on the premise that the included sample, `PlayButtonInterstitial.cs`, is used together with the uGUI button. First, set the playback button.
 
 1. Set up button (`PlayButton`) to start playing the video.
-1. Drag and drop the `PlayButtonInterstitial.cs` placed in Assets on to the button created in the in the 「Hierarchy」 tab.
-1. Select the button and click the +button in the "On Click()" column   of "Inspector".
-1. Select the "○" button from the target of the event added and select the PlayButton from "Scene" tab.
-1. From the "No Function" drop-down menu, select "PlayButton -> Show ()".
+1. Drag and drop the `PlayButtonInterstitial.cs` placed in Assets on to the button created in the in the `Hierarchy` tab.
+1. Select the button and click the +button in the `On Click()` column   of `Inspector`.
+1. Select the `○` button from the target of the event added and select the PlayButton from `Scene` tab.
+1. From the `No Function` drop-down menu, select `PlayButton -> Show ()`.
 
 This completes the setting of the playback button. Next, open `PlayButtonInterstitial.cs` and set the media ID and ad space id. Video ads will not be displayed unless it is set correctly for each OS that registered here.
 
