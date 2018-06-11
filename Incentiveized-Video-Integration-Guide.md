@@ -1,8 +1,8 @@
 Incentivized Video ad Integration
 
 ## Supported OS version
-- Android 4.1 and later
-- iOS 6.1 and later
+- Android 4.1 or higher
+- iOS 6.1 or higher
 
 ## How to get Unity Plug-In
 
