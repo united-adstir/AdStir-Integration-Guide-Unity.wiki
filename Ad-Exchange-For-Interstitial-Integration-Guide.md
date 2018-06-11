@@ -4,8 +4,8 @@
 
 ## How to get Unity Plugin
 
-1. Log in to the dashboard and select "Get SDK/Code" for the target ad space.   
-1. Download "adstir SDK (Unity Plugin)" from "SDK download".
+1. Log in to the dashboard and select `Get SDK/Code` for the target ad space.   
+1. Download `adstir SDK (Unity Plugin)` from `Download adstir SDK`.
 
 ## Import Unity Plugin
 
@@ -13,7 +13,7 @@ Open the project that you want to include, and double-click the Adstir-VideoAdSD
 
 ## Import GoogleMobileAdsUnityPlugin
 
-1. GoogleMobileAdsUnityPluginDownload [GoogleMobileAdsUnityPlugin](https://github.com/googleads/googleads-mobile-unity/releases).
+1. Download [GoogleMobileAdsUnityPlugin](https://github.com/googleads/googleads-mobile-unity/releases).
 1. Open the project that you want to included and double click the plugin that you download.
 1. Since PlayServicesResolver is already package with adstir's UnityPlugin, uncheck the PlayServicesResolver folder on the Import Unity Package screen. 
 1. Import all remaining files into the project. 
