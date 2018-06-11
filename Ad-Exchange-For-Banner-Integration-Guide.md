@@ -4,7 +4,7 @@
 
 ## How to get Unity Plugin
 
-1. Log in to the dashboard and select "tag / SDK" for the target ad space.  
+1. Log in to the dashboard and select "Get SDK/Code" for the target ad space.  
 1. Download "adstir SDK (Unity Plugin)" from "SDK download".
 
 ## Import Unity Plugin
