@@ -6,8 +6,8 @@ Incentivized Video ad Integration
 
 ## How to get Unity Plug-In
 
-1. Login to Adstir dashboard and select "Get SDK/Code" of the target ad spot.  
-1. Download "adstir SDK (Unity Plug-in)" from "Download adstir SDK".
+1. Login to Adstir dashboard and select `Get SDK/Code` of the target ad spot.  
+1. Download `adstir SDK (Unity Plug-in)` from `Download adstir SDK`.
 
 ## How to import Unity Plug-In
 
@@ -27,9 +27,9 @@ Included the sample here , the explanation will assuming  that `PlayButton.cs` i
 
 1. Set up button (`PlayButton`) to start playing the video.
 1. Drag and drop the `PlayButton.cs` placed in Assets on to the button created in the in the 「Hierarchy」 tab.
-1. Select the button and click the +button in the "On Click()" column   of "Inspector".
-1. Select the "○" button from the target of the event added and select the PlayButton from "Scene" tab.
-1. From the "No Function" drop-down menu, select "PlayButton -> Show ()".
+1. Select the button and click the +button in the `On Click()` column   of `Inspector`.
+1. Select the `○` button from the target of the event added and select the PlayButton from "Scene" tab.
+1. From the `No Function` drop-down menu, select `PlayButton -> Show ()`.
 
 This completes the setting of the playback button. Next, open the `PlayButton.cs` and setting up the `Media ID` also `Ad spot No`. The video ads will not be show if each of the registered OS is not setting up correctly.
 
