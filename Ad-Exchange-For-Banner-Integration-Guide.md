@@ -60,9 +60,9 @@ public class Banner : MonoBehaviour {
 	private void RequestBanner()
 	{
 		#if UNITY_ANDROID
-		string adUnitId = "/34264398/united_adstir_sample_android_87407";
+		string adUnitId = "INSERT_ANDROID_BANNER_AD_UNIT_ID_HERE";
 		#elif UNITY_IPHONE
-		string adUnitId = "/34264398/united_adstir_sample_ios_87406";
+		string adUnitId = "INSERT_IOS_BANNER_AD_UNIT_ID_HERE";
 		#else
 		string adUnitId = "unexpected_platform";
 		#endif
