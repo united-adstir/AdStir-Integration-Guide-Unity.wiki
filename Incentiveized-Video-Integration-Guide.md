@@ -7,7 +7,7 @@ Incentivized Video ad Integration
 ## How to get Unity Plug-In
 
 1. Login to Adstir dashboard and select `Get SDK/Code` of the target ad spot.  
-1. Download `adstir SDK (Unity Plug-in)` from `Download adstir SDK`.
+1. Download `adstir SDK (Unity Plugin)` from `Download adstir SDK`.
 
 ## How to import Unity Plug-In
 
