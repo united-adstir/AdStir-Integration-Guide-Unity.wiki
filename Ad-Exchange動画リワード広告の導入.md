@@ -1,5 +1,5 @@
 ## 対応OS
-- Android 4.4 以降必須
+- Android 4.1 以降必須 ([対応提携ネットワーク](https://github.com/united-adstir/AdStir-Integration-Guide-Android/wiki/%E5%AF%BE%E5%BF%9C%E6%8F%90%E6%90%BANW))
 - iOS 8.0以降必須
 
 ## Unityプラグインの入手
