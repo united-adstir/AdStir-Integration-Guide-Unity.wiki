@@ -17,6 +17,7 @@ Open the project that you want to include, and double-click the Adstir.unityPack
 1. Download [GoogleMobileAdsUnityPlugin](https://github.com/googleads/googleads-mobile-unity/releases).
 1. Open the project that you want to included and double click the plugin that you download.
 1. Since PlayServicesResolver is already package with adstir's UnityPlugin, uncheck the PlayServicesResolver folder on the Import Unity Package screen. 
+   * also uncheck GoogleMobileAds.Editor.GoogleMobileAdsDependencies.xml
 1. Import all remaining files into the project. 
 
 ## Import Google Play services

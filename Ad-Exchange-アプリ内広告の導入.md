@@ -16,6 +16,7 @@
 1. [GoogleMobileAdsUnityPlugin](https://github.com/googleads/googleads-mobile-unity/releases)をダウンロードします。
 1. 組み込みたいプロジェクトを開いた状態で、ダウンロードしたプラグインをダブルクリックします。
 1. PlayServicesResolverは、adstirのUnityPluginにすでに同梱されているため、Import Unity Pakageの画面で、PlayServicesResolverフォルダのチェックマークを外します。
+   * GoogleMobileAds.Editor.GoogleMobileAdsDependencies.xmlも外します。
 1. 残りの全てのファイルをプロジェクトにインポートします。
 
 ## Google Play servicesのインポート
