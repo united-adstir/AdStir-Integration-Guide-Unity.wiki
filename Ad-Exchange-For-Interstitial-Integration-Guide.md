@@ -1,6 +1,6 @@
 ## Supported OS　version
-- Requires Android 4.1 and higher 
-- Requires iOS 6.0 and higher
+- Requires Android 4.4 and higher
+- Requires iOS 8.0 and higher
 
 ## How to get Unity Plugin
 

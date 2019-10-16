@@ -2,6 +2,10 @@
 - Android 4.4 以降必須
 - iOS 8.0以降必須
 
+## 対応提携ネットワークについて
+
+対応提携ネットワークについては[[こちら|対応提携ネットワーク]]をご覧ください。
+
 ## Unityプラグインの入手
 
 1. 管理画面にログインして、対象の枠の「タグ/SDK」を選択してください。  
@@ -13,11 +17,22 @@
 
 ## GoogleMobileAdsUnityPluginのインポート
 
-1. [GoogleMobileAdsUnityPlugin](https://github.com/googleads/googleads-mobile-unity/releases)をダウンロードします。
+1. [GoogleMobileAdsUnityPlugin](https://github.com/googleads/googleads-mobile-unity/releases/tag/3.17.0)をダウンロードします。
 1. 組み込みたいプロジェクトを開いた状態で、ダウンロードしたプラグインをダブルクリックします。
 1. PlayServicesResolverは、adstirのUnityPluginにすでに同梱されているため、Import Unity Pakageの画面で、PlayServicesResolverフォルダのチェックマークを外します。
-   * GoogleMobileAds.Editor.GoogleMobileAdsDependencies.xmlも外します。
 1. 残りの全てのファイルをプロジェクトにインポートします。
+1. Assets/Plugins/Android/GoogleMoobileAdsPlugin/AndroidManifest.xml を下記のように変更します。
+   * com.google.android.gms.ads.APPLICATION_IDのmeta-dataを削除し、下記を追加します。
+
+     ```xml
+     <meta-data android:name="com.google.android.gms.ads.AD_MANAGER_APP" android:value="true"/>
+     ```
+1. Assets/GoogleMobileAds/Editor/PlistProsessor.cs を下記のように変更します。
+   * plist.root.SetStringをコメントアウトして、下記を追加
+
+      ```
+        plist.root.SetBoolean("GADIsAdManagerApp", true);
+      ```
 
 ## 広告の設置
 実装方法の詳細については[こちら](https://developers.google.com/admob/unity/interstitial)を参照してください。

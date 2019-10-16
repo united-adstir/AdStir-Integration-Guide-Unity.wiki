@@ -2,6 +2,10 @@
 - Android 4.1 以降必須 ([対応提携ネットワーク](https://github.com/united-adstir/AdStir-Integration-Guide-Android/wiki/%E5%AF%BE%E5%BF%9C%E6%8F%90%E6%90%BANW))
 - iOS 8.0以降必須
 
+## 対応提携ネットワークについて
+
+対応提携ネットワークについては[[こちら|対応提携ネットワーク]]をご覧ください。
+
 ## Unityプラグインの入手
 
 1. 管理画面にログインして、対象の枠の「タグ/SDK」を選択してください。  
@@ -13,11 +17,14 @@
 
 ## GoogleMobileAdsUnityPluginのインポート
 
-1. [GoogleMobileAdsUnityPlugin](https://github.com/googleads/googleads-mobile-unity/releases)をダウンロードします。
+1. [GoogleMobileAdsUnityPlugin](https://github.com/googleads/googleads-mobile-unity/releases/tag/3.17.0)をダウンロードします。
 1. 組み込みたいプロジェクトを開いた状態で、ダウンロードしたプラグインをダブルクリックします。
 1. PlayServicesResolverは、adstirのUnityPluginにすでに同梱されているため、Import Unity Pakageの画面で、PlayServicesResolverフォルダのチェックマークを外します。
-   * GoogleMobileAds.Editor.GoogleMobileAdsDependencies.xmlも外します。
 1. 残りの全てのファイルをプロジェクトにインポートします。
+1. Assets/Plugins/Android/GoogleMoobileAdsPlugin/AndroidManifest.xml を下記のように変更します。
+  * [ADMOB APPLICATION ID]を自分のappidに変更。
+1. Assets/GoogleMobileAds/Editor/PlistProsessor.cs を下記のように変更します。
+  * appIdを自分のものに変更。
 
 ## AdMob 管理画面での配信設定
 ### Android
